@@ -1,10 +1,17 @@
 # RepoMind
 
-> **"Understand any codebase. Navigate any complexity."**
+RepoMind maps the relationships between files and functions in a GitHub repository. Our four-person hackathon team used that map to help developers explore unfamiliar code.
 
-RepoMind is an intelligent codebase exploration and open-source contribution platform. It allows developers to connect any public GitHub repository and interact with its source code through AI-powered analysis, an Obsidian-style visual architecture exploration graph, function relationship mapping, commit history analysis, and contribution assistance.
+[Team repository](https://github.com/adhithyapandiri-a11y/AdiYogeeZ) · [Live demo](https://adiyogeez.vercel.app) · [My merged pull request](https://github.com/adhithyapandiri-a11y/AdiYogeeZ/pull/2)
 
----
+## My contribution to the team
+
+The team selected two of my ideas. I implemented both in [PR #2](https://github.com/adhithyapandiri-a11y/AdiYogeeZ/pull/2/files).
+
+1. **Good-first-issue matchmaker.** A small edit can affect many callers. I used dependency counts from the parsed syntax tree to score how isolated a file is and surfaced that score as a risk label. A low caller count is a starting point for review, not a guarantee of safety.
+2. **Draft Git patch.** I added a workflow for reviewing a proposed change as a diff before deciding whether to apply it.
+
+This is my fork. The sections below describe the full team application.
 
 ## 🌟 Key Features & Modules
 
